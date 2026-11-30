@@ -1,5 +1,5 @@
 summary: A command-line tool for synchronizing files
 webpage: https://rsync.samba.org/
 version: 3.5.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.11.27/rsync-3.5.2-freebsd-14.1-amd64.release.tar.xz
-bin-sha: 5918753ad528c77ca3b2b210fc564b448523ddd308e9338d7d2f47edea117260
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.11.30/rsync-3.5.2-freebsd-14.1-amd64.release.tar.xz
+bin-sha: bf0cfd203a8af401ca94efe7a6d1294ce8f8c4f4a6f191d427b4ce0b808bc779
