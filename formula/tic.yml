@@ -1,5 +1,5 @@
 summary: A command-line tool to translates a terminfo file from source format into compiled format
 webpage: https://www.gnu.org/software/ncurses
 version: 6.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.11.30/tic-6.5-freebsd-14.1-amd64.release.tar.xz
-bin-sha: 425b962fc421e5b422982207c1a1c73d23db2ef29f8ff89650c51481b82c080a
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.07/tic-6.5-freebsd-14.1-amd64.release.tar.xz
+bin-sha: 5ef0e8e5cb6d98a5b3039b627827016f42073b1cc6cbd6440c4aa40042f56229

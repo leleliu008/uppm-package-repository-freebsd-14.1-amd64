@@ -1,5 +1,5 @@
 summary: A command-line tool for generating scripting interfaces to C/C++ code
 webpage: https://www.swig.org/
 version: 4.4.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.11.30/swig-4.4.1-freebsd-14.1-amd64.release.tar.xz
-bin-sha: cc1879c0b69a68677eef18eed3e03921bb1fcfb932209602a7d0680fcd99f4ba
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.07/swig-4.4.1-freebsd-14.1-amd64.release.tar.xz
+bin-sha: a846de5b2336994aa81a909a40a74b95e1bbe632b7e2a497698b023dab282038

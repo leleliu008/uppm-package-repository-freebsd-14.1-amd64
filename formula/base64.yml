@@ -1,5 +1,5 @@
 summary: base64 encoder and decoder
 webpage: https://github.com/leleliu008/C-examples
-version: 2026.11.30
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.11.30/base64-2026.11.30-freebsd-14.1-amd64.release.tar.xz
-bin-sha: 92379bed238fc283a6e037abaef8c92efa5f7c957c75b2dbc56758829912172b
+version: 2026.12.07
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.07/base64-2026.12.07-freebsd-14.1-amd64.release.tar.xz
+bin-sha: 278571aa8588458d4abcb12a9474e2db57143060e251c45a4fa28cff554024b9

@@ -1,5 +1,5 @@
 summary: flock(1) locks files
 webpage: https://github.com/discoteq/flock
 version: 0.4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.11.30/flock-0.4.0-freebsd-14.1-amd64.release.tar.xz
-bin-sha: 0ced8eb7015c291bf9bc5c6d23c53a76cc5df51f34f38f55dd0b5df124f4917e
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.07/flock-0.4.0-freebsd-14.1-amd64.release.tar.xz
+bin-sha: 88af81af2f52a5c2720ad9ab6a328047fa108c13df9df034e9410a0283e11ebe
