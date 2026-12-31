@@ -1,5 +1,5 @@
 summary: Open source programming language to build simple/reliable/efficient software
 webpage: https://go.dev/
 version: 1.23.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.07/golang-1.23.7-freebsd-14.1-amd64.release.tar.xz
-bin-sha: 753474491b7727fef0f762da332a54684c2065969668b8abc5be2ea45502b17b
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.31/golang-1.23.7-freebsd-14.1-amd64.release.tar.xz
+bin-sha: 3d73e4409312ebc85a105a6b78b7041ea4fc387e38234f8c17cf607c83d7f9d3

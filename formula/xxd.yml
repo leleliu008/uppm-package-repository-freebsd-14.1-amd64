@@ -1,5 +1,5 @@
 summary: A command-line tool to create a hex dump of a given file or standard input
 webpage: https://www.vim.org/
-version: 9.2.0750
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.07/xxd-9.2.0750-freebsd-14.1-amd64.release.tar.xz
-bin-sha: bd630c850289a42864349a60920b96a062c5f5618e8d0faa9d7c5f9f5daade2b
+version: 9.2.1600
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.31/xxd-9.2.1600-freebsd-14.1-amd64.release.tar.xz
+bin-sha: 04758291fb9e15e07b8d0dc3a7d7dbe33770eb002aab630cc27b586a9260eaa3

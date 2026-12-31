@@ -1,5 +1,5 @@
 summary: A shell extension to navigate your filesystem faster
 webpage: https://github.com/ajeetdsouza/zoxide
-version: 0.10.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.07/zoxide-0.10.0-freebsd-14.1-amd64.release.tar.xz
-bin-sha: 5aa2c2488f3490fe6ff8893d91830bfff76580a386763c16a8c9d9b051a325b3
+version: 0.11.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.31/zoxide-0.11.0-freebsd-14.1-amd64.release.tar.xz
+bin-sha: dd0a607bb1acd44a699deeb4345d23f0e5d20e89460c868d5e11323274e0f1c5

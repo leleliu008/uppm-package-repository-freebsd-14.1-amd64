@@ -1,5 +1,5 @@
 summary: A small man page generator
 webpage: https://sr.ht/~sircmpwn/scdoc/
-version: 1.11.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.07/scdoc-1.11.4-freebsd-14.1-amd64.release.tar.xz
-bin-sha: 60e9cbebf691777ad16da091785dbd2255cb57889566e0917f17139c59151353
+version: 1.11.5
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.31/scdoc-1.11.5-freebsd-14.1-amd64.release.tar.xz
+bin-sha: 19e7474cdc2be0d970b87a186ccacf1f54f4aa98e09b6bd1bcb2fb85cceb560f

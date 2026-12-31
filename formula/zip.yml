@@ -1,5 +1,5 @@
 summary: Compression and file packaging/archive utility
 webpage: https://infozip.sourceforge.io/Zip.html
 version: 3.0.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.07/zip-3.0.13-freebsd-14.1-amd64.release.tar.xz
-bin-sha: 1c0cae94f9a9f6b8544da39610b8b5a9e32c6cc0dfcd42fb4009a232b891973a
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.1-amd64/releases/download/2026.12.31/zip-3.0.13-freebsd-14.1-amd64.release.tar.xz
+bin-sha: 08a6d463129239b79fe06f9295006f04c3e4e150fa53dc94dcd05ba3b8e18282
